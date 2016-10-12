@@ -1,3 +1,4 @@
+<a id="chapter-1"></a>
 Un programa es principalmente una colección de objetos hablando con otros objetos por  medio de invocaciones a sus métodos. Cada objeto es de un tipo, y cada tipo está definido por una clase o una interfaz. La mayoría de los programas Java usan una colección de objetos de muchos tipos diferentes. Conceptos básicos:
  + Clase: Es una plantilla que describe el tipo de estado y comportamiento que objetos de dicho tipo soportan.
  + Objeto: En tiempo de ejecución , cuando la JVM encuentra la keyword new, usa clase apropiada para construir el objeto que es una instancia de dicha clase. El objeto tendrá su propio estado y acceso a todos su comportamiento definido por su clase.
