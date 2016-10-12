@@ -39,7 +39,6 @@ Reglas a la hora de declarar una interfaz:
 
 Declaración de una interfaz:
 > public abstract interface Rollable{}
-
 > public interface Rollable {}
 
 Declaración de métodos dentro de una interfaz:
@@ -65,19 +64,12 @@ Las constantes de una interfaz son de forma implicita  public static final.
 Al colocar una constante en una interfaz cualquier clase que implemente la interfaz tiene acceso directo a la constante.
 
 Declaraciones legales de constantes en interfaces
->public int x = 1;               // Looks non-static and non-final, but isn't!
-
->int x = 1;                      // Looks default, non-final, non-static, but isn't!
-
->static int x = 1;               // Doesn't show final or public
-
->final int x = 1;                // Doesn't show static or public
-
->public static int x = 1;        // Doesn't show final
-
->public final int x = 1;         // Doesn't show static
-
->static final int x = 1          // Doesn't show public
-
->public static final int x = 1;  // what you get implicitly
+* public int x = 1;               // Looks non-static and non-final, but isn't!
+* int x = 1;                      // Looks default, non-final, non-static, but isn't!
+* static int x = 1;               // Doesn't show final or public
+* final int x = 1;                // Doesn't show static or public
+* public static int x = 1;        // Doesn't show final
+* public final int x = 1;         // Doesn't show static
+* static final int x = 1          // Doesn't show public
+* public static final int x = 1;  // what you get implicitly
 
