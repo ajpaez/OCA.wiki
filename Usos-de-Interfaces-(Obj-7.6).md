@@ -1,0 +1,1 @@
+#Declarando una interfaz
