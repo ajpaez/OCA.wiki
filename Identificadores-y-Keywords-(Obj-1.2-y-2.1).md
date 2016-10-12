@@ -1,5 +1,4 @@
-# Identifiers and Keywords 
-## Identificadores legales
+# Identificadores legales
 Técnicamente, los identificadores legales deben estar compuestos solo por caracteres Unicode, números, símbolos de moneda y caracteres conectores. 
 Estas son las reglas que se deben cumplir los identificadores:
  + Deben comenzar con una letra, un carácter de monede ($) o el carácter conector (_). NO pueden empezar por un DÍGITO!
@@ -39,7 +38,7 @@ Expresión regular para los identificadores:
 |  throws |  transient |  try |  void |  volatile |  while|  
 |  assert |  enum|  
 
-### Convenciones de código Java de Oracle
+# Convenciones de código Java de Oracle
 [Aquí](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) puedes encontrar las convenciones de Oracle a la hora de escribir código.
 
 Estos son los estándares de nomenclatura que Oracle recomienda y que utilizamos en el examen y en la mayoría del libro:
