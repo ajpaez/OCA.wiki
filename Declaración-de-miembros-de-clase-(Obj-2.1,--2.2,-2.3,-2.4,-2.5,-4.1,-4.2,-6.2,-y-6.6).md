@@ -61,10 +61,22 @@ Cuando se declara un miembro como privado este no puede heredarse. Por tanto una
 ##Miembros protected y default
 Ambos modificadores de control de acceso son casi idénticos, pero con una diferencia. Un miembro default puede ser accecido solo si la clase que quiere acceder a el está en el mismo paquete, mientras que un miembro protected puede ser accedido por herencia por una subclase incluso si la subclase esta en un paquete diferente. 
 La subclase puede acceder a el a través de this, por ejemplo, pero no a través del operador punto, no puede instanciar un objeto de la superclase y esperar poder utilizar el miembro protected. A grandes rasgos protected=herencia.
-###Protected en detalle
+Las clases que hereden de la subclase que ya heredaba de la superclase que contiene el miembro protected no tienen acceso a los miembros protecteds.
 
+##Variables locales y modificadores de acceso.
+Los modificadores de acceso nunca aplican a varables locales.
 
+Combinaciones de modificadores de acceso y su visibilidad:
 
+| Visibility | Public | Protected | Default | Private|
+| ------ | ------  | ------ | ------ | ------ |
+| From the same class | Yes | Yes | Yes | Yes |
+| From any class in the same package | Yes | Yes | Yes | No |
+| From a subclass in the same package | Yes | Yes | Yes | No |
+| From a subclass outside the same package  | Yes | Yes, through inheritance | No | No |
+| From any nonsubclass class outside the package | Yes | No | No | No|
+
+# Modificadores de no acceso
 
 
 
