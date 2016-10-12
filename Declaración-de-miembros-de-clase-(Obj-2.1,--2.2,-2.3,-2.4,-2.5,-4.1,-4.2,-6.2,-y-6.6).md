@@ -52,3 +52,31 @@ class Moo extends Zoo {
 ```
 
 ##Miembros públicos
+Cuando un miembro, bien una variable o un método, es declarado como publico, esto significa que todas las otras clases, independientemente del paquete al que pertenezcan, puede ser accedido (suponiendo que la clase es visible).
+Para una subclase, si un miembro de la superclase es declarado como publico, la subclase lo hereda aunque no se encuentre en el mismo paquete.
+##Miembros privados
+Los miembros declarados como privados solo pueden ser accedidos desde el miembro que lo declare. Si se intentan llamar desde otra clase, es como si no existiesen. 
+¿Qué ocurre con la herencia de métodos privados?
+Cuando se declara un miembro como privado este no puede heredarse. Por tanto una subclase no podrá ver ni utilizar un miembro privado de la superclase. Por todo lo anterior, puede existir en la subclase un método que se llame igual al privado de la superclase, esto no se considera overriding!!. 
+##Miembros protected y default
+Ambos modificadores de control de acceso son casi idénticos, pero con una diferencia. Un miembro default puede ser accecido solo si la clase que quiere acceder a el está en el mismo paquete, mientras que un miembro protected puede ser accedido por herencia por una subclase incluso si la subclase esta en un paquete diferente. 
+La subclase puede acceder a el a través de this, por ejemplo, pero no a través del operador punto, no puede instanciar un objeto de la superclase y esperar poder utilizar el miembro protected. A grandes rasgos protected=herencia.
+###Protected en detalle
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
