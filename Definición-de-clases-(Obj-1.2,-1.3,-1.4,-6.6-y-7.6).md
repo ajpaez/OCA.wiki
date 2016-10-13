@@ -116,6 +116,7 @@ abstract class Car {
 }
 ```
 **NOTA:** los métodos marcados como abstract deben acabar en punto y coma (;)
+
 Si una clase tiene métodos abstractos, la clase debe ser marcada como abstracta también. Los métodos no marcados con abstract son accesibles para todas las sublcases por herencia e implementar solo los métodos que necesiten redefinir su comportamiento. NO se pueden marcar una clase como abstracta y final, tiene significados opuestos (y no compila)
 
 
