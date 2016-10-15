@@ -6,4 +6,5 @@ Welcome to the OCA wiki!
    + 1.3 [Definición de clases] (https://github.com/ajpaez/OCA/wiki/1.3-Definici%C3%B3n-de-clases)
    + 1.4 [Uso de interfaces] (https://github.com/ajpaez/OCA/wiki/1.4-Usos-de-Interfaces)
    + 1.5 [Declaración de miembros clase] (https://github.com/ajpaez/OCA/wiki/1.5-Declaraci%C3%B3n-de-miembros-de-clase)
+   + 1.6 [Declaración y uso de enum] (https://github.com/ajpaez/OCA/wiki/Declaraci%C3%B3n-y-uso-de-enum)
 
