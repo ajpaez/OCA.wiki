@@ -1,12 +1,14 @@
+> (OCA Objective 1.2 and OCP Objective 2.5)
+
 # Declaración de enum
 Los enum restringen el valor que contendrá una variable a unos pocos valores predefinidos.
-Ejemplo de declaracion:
+Ejemplo de declaración:
 ```java
 enum CoffeeSize { BIG, HUGE, OVERWHELMING };
 ```
-No es requerido que las constantes del enum estén en mayusuclas, peo si recomendado por oracle.
-Pueden ser declaradas en su propia clase o en una clase separada, pero NUNCA dentro de un metodo.
-Cada uno de los enumerados será un objeto del tipo de la enumeracion, así, BIG es de tipo CofeeSize.
+No es requerido que las constantes del enum estén en mayúsculas, peo si recomendado por oracle.
+Pueden ser declaradas en su propia clase o en una clase separada, pero NUNCA dentro de un método.
+Cada uno de los enumerados será un objeto del tipo de la enumeración, así, BIG es de tipo CofeeSize.
 #Declaración de constructores, métodos y variables en un enum.
 
 ```java
@@ -35,20 +37,18 @@ class Coffee {
 }
 ```
 
-+ No puedes NUNCA llamar al constructor de un enum directamente, es llamado automaticamente con el argumento definido en la constante.
++ No puedes NUNCA llamar al constructor de un enum directamente, es llamado automáticamente con el argumento definido en la constante.
 + Se pueden pasar mas de un argumento al constructor y sobrecargarlo.
 
-Y finalmente, puedes definir dentro de un unumerado una clase anonima interna, esta se conoce como _cuerpo de clase especifica constnate_
+Y finalmente, puedes definir dentro de un unumerado una clase anónima interna, esta se conoce como _cuerpo de clase especifica constnate_
 Ejemplo en el que se necesita que OVERWHELMING sobreescriba el metodo getLidCode:
 
 ```java 
 enum CoffeeSize {
      BIG(8),
      HUGE(10),
-     OVERWHELMING(16) {               // start a code block that defines
-                                      // the "body" for this constant
-       public String getLidCode() {   // override the method
-                                      // defined in CoffeeSize
+     OVERWHELMING(16) {               // start a code block that defines the "body" for this constant
+       public String getLidCode() {   // override the method defined in CoffeeSize
          return "A";
        }
      };    // the semicolon is REQUIRED when more code follows
@@ -59,14 +59,9 @@ enum CoffeeSize {
     public int getOunces() {
       return ounces;
     }
-    public String getLidCode() {     // this method is overridden
-                                     // by the OVERWHELMING constant
-      return "B";                    // the default value we want to
-                                     // return for CoffeeSize constants
+    public String getLidCode() {     // this method is overridden by the OVERWHELMING constant
+      return "B";                    // the default value we want to return for CoffeeSize constants
     }
 }
 ```
-
-
-
 
