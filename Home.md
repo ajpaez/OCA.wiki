@@ -8,3 +8,11 @@ Welcome to the OCA wiki!
    + 1.5 [Declaración de miembros clase] (https://github.com/ajpaez/OCA/wiki/1.5-Declaraci%C3%B3n-de-miembros-de-clase)
    + 1.6 [Declaración y uso de enum] (https://github.com/ajpaez/OCA/wiki/1.6-Declaraci%C3%B3n-y-uso-de-enum)
 
++ 2. Orientación a objetos
+   + 2.1 [Encapsulación](https://github.com/ajpaez/OCA/wiki/2.1-Encapsulaci%C3%B3n)
+   + 2.2 [Herencia y polimorfismo](https://github.com/ajpaez/OCA/wiki/2.2-Herencia-y-polimorfismo)
+   + 2.3 [Polimorfismo] (https://github.com/ajpaez/OCA/wiki/2.3-Polimorfismo)
+   + 2.4 [Overriding Overloading] (https://github.com/ajpaez/OCA/wiki/2.4-Overriding-Overloading)
+   + 2.5 [Casting] (https://github.com/ajpaez/OCA/wiki/2.5-Casting)
+   + 2.6 [Implementado una interfaz] (https://github.com/ajpaez/OCA/wiki/2.6-Implementado-una-interfaz)
+   + 2.7 [Tipos de return válidos] (https://github.com/ajpaez/OCA/wiki/2.7-Tipos-de-return-v%C3%A1lidos)
