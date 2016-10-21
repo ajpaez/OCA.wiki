@@ -16,3 +16,5 @@ Welcome to the OCA wiki!
    + 2.5 [Casting] (https://github.com/ajpaez/OCA/wiki/2.5-Casting)
    + 2.6 [Implementado una interfaz] (https://github.com/ajpaez/OCA/wiki/2.6-Implementado-una-interfaz)
    + 2.7 [Tipos de return válidos] (https://github.com/ajpaez/OCA/wiki/2.7-Tipos-de-return-v%C3%A1lidos)
+   + 2.8 [Constructores e instanciación](https://github.com/ajpaez/OCA/wiki/2.8-Constructores-e-instanciacion)
+   + 2.9 [Estáticos](https://github.com/ajpaez/OCA/wiki/2.9Est%C3%A1ticos)
