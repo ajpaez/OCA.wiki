@@ -16,3 +16,12 @@
    + 2.7 [Tipos de return válidos] (https://github.com/ajpaez/OCA/wiki/2.7-Tipos-de-return-v%C3%A1lidos)
    + 2.8 [Constructores e instanciación](https://github.com/ajpaez/OCA/wiki/2.8-Constructores-e-instanciacion)
    + 2.9 [Estáticos](https://github.com/ajpaez/OCA/wiki/2.9Est%C3%A1ticos)
+
+3. Asignaciones
+   + 3.1 [El Stack y el Heap](https://github.com/ajpaez/OCA/wiki/3.1-El-Stack-y-el-Heap)
+   + 3.2 [Literales, asignaciones y variables](https://github.com/ajpaez/OCA/wiki/3.2-Literales,-asignaciones-y-variables)
+   + 3.3 [Scope] (https://github.com/ajpaez/OCA/wiki/3.3-Scope)
+   + 3.4 [Inicialización de variables] (https://github.com/ajpaez/OCA/wiki/3.4-Inicializaci%C3%B3n-de-variables)
+   + 3.5 [Paso de variables a métodos] (https://github.com/ajpaez/OCA/wiki/3.5-Paso-de-variables-a-metodos)
+   + 3.6 [Recolector de basura] (https://github.com/ajpaez/OCA/wiki/3.6-Recolector-de-basura)
+
