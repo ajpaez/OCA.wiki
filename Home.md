@@ -27,5 +27,5 @@ Welcome to the OCA wiki!
    + 3.5 [Paso de variables a métodos] (https://github.com/ajpaez/OCA/wiki/3.5-Paso-de-variables-a-m%C3%A9todos)
    + 3.6 [Recolector de basura] (https://github.com/ajpaez/OCA/wiki/3.6-Recolector-de-basura)
 
-3. Operadores Java
-   + 3.1 [Operadores](https://github.com/ajpaez/OCA/wiki/Operadores-Java)
+4. Operadores Java
+   + 4.1 [Operadores](https://github.com/ajpaez/OCA/wiki/Operadores-Java)
