@@ -29,3 +29,8 @@ Welcome to the OCA wiki!
 
 4. Operadores Java
    + 4.1 [Operadores](https://github.com/ajpaez/OCA/wiki/Operadores-Java)
+
+5. Trabajando con Strings, Arrays y ArraysLits
+   + 5.1 [Usando String y StringBuilder](https://github.com/ajpaez/OCA/wiki/5.1-Usando-String-y-StringBuilder)
+   + 5.2 [Usando Arrays](https://github.com/ajpaez/OCA/wiki/5.2-Usando-Arrays)
+   + 5.3 [Usando ArrayList](https://github.com/ajpaez/OCA/wiki/5.3-Usando-ArrayList)
