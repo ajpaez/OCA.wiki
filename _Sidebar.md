@@ -33,3 +33,9 @@
    + 5.2 [Usando Arrays](https://github.com/ajpaez/OCA/wiki/5.2-Usando-Arrays)
    + 5.3 [Usando ArrayList](https://github.com/ajpaez/OCA/wiki/5.3-Usando-ArrayList)
 
+6. Trabajando con Strings, Arrays y ArraysLits
+   + 6.1 [Uso de instrucciones if y switch](https://github.com/ajpaez/OCA/wiki/6.1-Uso-de-instrucciones-if-y-switch)
+   + 6.2 [Creating Loops Constructs](https://github.com/ajpaez/OCA/wiki/6.2-Creating-Loops-Constructs)
+   + 6.3 [Manejo de excepciones](https://github.com/ajpaez/OCA/wiki/6.3-Manejo-de-excepciones)
+   + 6.4 [Exception y Error comunes](https://github.com/ajpaez/OCA/wiki/6.4-Exception-y-Error-comunes)
+
