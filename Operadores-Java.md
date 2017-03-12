@@ -5,7 +5,7 @@
 # Operadores de asignación
 En el capitulo 3 ya se cubrió la mayor parte de la funcionalidad del operador de asignación (=). Para resumir:
 
- *  Cuando se asignen valores a un primitivos, los tamaños deben coincidir. Asegúrate de que sabes donde tiene lugar un casting implícito, donde es necesario un casting explicito y donde se va a producir truncamiento.
+ *  Cuando se asignan valores a un primitivos, los tamaños deben coincidir. Asegúrate de que sabes donde tiene lugar un casting implícito, donde es necesario un casting explicito y donde se va a producir truncamiento.
  *  Recuerda que las variable de referencia no son objetos, es la forma de obtener un objeto. 
  * Cuando asignes un valor a una variable de referencia, los tipos deben coincidir. Recuerda las reglas para los supertipos, subtipos y arrays. 
 
@@ -35,7 +35,7 @@ Java tiene cuatro operadores que pueden ser usados para comparar combinaciones d
 Cuando se comparen un caracteres entre si o un carácter con un numero, java usara su valor unicode para ello.
 ## Operador de igualdad
 Java tiene dos operadores relacionales (también llamados operadores de igualdad) que comparan dos cosas similares y devuelven un blooean true si son iguales. Estos son:
-* >== Equal (also known as equal to)
+* == Equal (also known as equal to)
 * != Not equal (also known as not equal to)
 
 Dichos operadores actúan sobre:
@@ -75,7 +75,7 @@ class ComparePrimitives {
 Su salida será: "b is true", ya que se produce la asignación de la variable y posteriormente la lectura de ella.
 
 ### Igualdad para variables de referencia
-Recuerda que == compara bit a bit el valor de las variables por tanto dado el sigeuinte codigo:
+Recuerda que == compara bit a bit el valor de las variables por tanto dado el siguiente código:
 ```java
 JButton a = new JButton("Exit");
 JButton b = new JButton("Exit");
@@ -91,15 +91,17 @@ Podemos ver que A y C tiene la misma  referencia, por tanto, son iguales, == no 
 
 ## Igualdad para String y java.lang.Object.equals()
 Utilizamos == para determinar si dos variables de referencia se refieren al mismo objeto. Dado que los objetos son el centro de Java, todas las clases en Java heredan un método de la clase Object que comprueba si dos objetos son "iguales". El método es equals(). 
-El método equals es usado para determinar si dos objetos de la misma clase son significativamente equivalente. Para las clases que se crean existe la posibilidad de sobreescribir el método equals() que heredan las nuevas clases y crear tu propia definición de significativamente iguales para las instancias de las nuevas clases. 
+El método equals es usado para determinar si dos objetos de la misma clase son significativamente equivalente. Para las clases que se crean existe la posibilidad de sobreescribir el método equals() que heredan las nuevas clases y crear tu propia implementacion de equals para las instancias de las nuevas clases. 
 ### Equals() en Object
-El método equals en la clase objetc funciona de la misma manera que el operador ==. SI dos referencias apuntan al mismo objeto, el método equals devuelve true. Si dos apuntan a diferentes objetos, aunque ellos tengan los mismos valores, el método devolverá false.
+El método equals en la clase objetc funciona de la misma manera que el operador ==. Si dos referencias apuntan al mismo objeto, el método equals devuelve true. Si dos apuntan a diferentes objetos, aunque ellos tengan los mismos valores, el método devolverá false.
 
 ### Equals() en Strings
 El método equals en la clase String esta sobreescrito. Cuando se usa el método equals para comparar dos String, este devuelve true si los dos strings tienen el mismo valor o false si tienen diferentes valores. El método equals en String es case sensitive.
 
+>Metafora: [Meet Jourman](http://stackoverflow.com/questions/767372/java-string-equals-versus/16194428#16194428)
+
 ## Igualdad en enums
-Una vez declarado un enum, este no es ampliable. En tiempo de ejecución, no hay manera de añadir constantes adicionales a la enumeración. Para comparar enums se puede usar tanto == como el método equals para determinar si dos variables distintas se refieren a la misma constante de la enumeración, por tanto, para el sigueinte fragmento de codigo, la respuesta es true a las dos comparaciones:
+Una vez declarado un enum, este no es ampliable. En tiempo de ejecución, no hay manera de añadir constantes adicionales a la enumeración. Para comparar enums se puede usar tanto == como el método equals para determinar si dos variables distintas se refieren a la misma constante de la enumeración, por tanto, para el siguiente fragmento de código, la respuesta es true a las dos comparaciones:
 
 ```java
 Color c1 = Color.RED;  Color c2 = Color.RED;
