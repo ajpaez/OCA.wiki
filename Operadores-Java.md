@@ -27,10 +27,10 @@ x *= 2 + 5; no es igual a esto x = (x * 2) + 5;  su calculo correcto es x = x * 
 Se cubrirán seis operadores relaccionales (<, <=, >, >=, ==, y !=). El resultado de estos operadores siempre es un valor boolean (true o false) .
 
 Java tiene cuatro operadores que pueden ser usados para comparar combinaciones de enteros, números en punto flotante y characters:
-* > Greater than
-* >= Greater than or equal to
-* < Less than
-* <= Less than or equal to
+* Greater than >
+* Greater than or equal to >=
+* Less than <
+* Less than or equal to <= 
 
 Cuando se comparen un caracteres entre si o un carácter con un numero, java usara su valor unicode para ello.
 ## Operador de igualdad
@@ -71,8 +71,13 @@ class ComparePrimitives {
 11. boolean b = false;
 12. if (b = true) { System.out.println("b is true");
 13. } else { System.out.println("b is false");  }
+.......
+15. boolean b1 = false; int i1 = 2; int i2 = 3;
+16. if (b1 = i1 == i2){ System.out.println("true"); } 
+17. else{    System.out.println("false"); }
 ```
-Su salida será: "b is true", ya que se produce la asignación de la variable y posteriormente la lectura de ella.
+Para el primer bloque if, su salida será: "b is true", ya que se produce la asignación de la variable y posteriormente la lectura de ella.
+Para el segunfo bloque if, se mostrará por pantalla "false" ya que se evaluará como  b1 = (i1 == i2) dado que el operador == tiene precedendia sobre =
 
 ### Igualdad para variables de referencia
 Recuerda que == compara bit a bit el valor de las variables por tanto dado el siguiente código:
